@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Dataset (not included in the repo — see README)
+Potato blight/
+data/
+dataset/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
